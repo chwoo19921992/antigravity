@@ -1,0 +1,132 @@
+<section id="44:5166" name="footer,header,inputfield" x="2022" y="26223" width="5397" height="2337">
+  <frame id="44:5167" name="Input Field" x="1419" y="1164" width="482" height="205">
+    <symbol id="44:5168" name="State=Default, Value Type=Placeholder" x="21" y="114" width="120" height="70" />
+    <symbol id="44:5174" name="State=Default, Value Type=Default" x="21" y="20" width="120" height="70" />
+    <symbol id="44:5180" name="State=Error, Value Type=Placeholder" x="341" y="114" width="120" height="70" />
+    <symbol id="44:5186" name="State=Error, Value Type=Default" x="341" y="20" width="120" height="70" />
+    <symbol id="44:5192" name="State=Disabled, Value Type=Placeholder" x="181" y="114" width="120" height="70" />
+    <symbol id="44:5198" name="State=Disabled, Value Type=Default" x="181" y="20" width="120" height="70" />
+  </frame>
+  <frame id="44:5204" name="Footer" x="119" y="114" width="1695" height="959">
+    <symbol id="44:5205" name="Platform=Desktop" x="20" y="20" width="1200" height="468" />
+    <symbol id="44:5221" name="Platform=Mobile" x="1300" y="20" width="375" height="919" />
+  </frame>
+  <frame id="44:5238" name="Header" x="119" y="1164" width="1240" height="1036">
+    <symbol id="44:5239" name="Platform=Desktop, State=Default" x="20" y="20" width="1200" height="99" />
+    <symbol id="44:5247" name="Platform=Mobile, State=Default" x="20" y="204" width="375" height="84" />
+    <symbol id="44:5255" name="Platform=Mobile, State=Open" x="475" y="204" width="375" height="812" />
+  </frame>
+  <section id="44:5264" x="1901" y="94" width="2842" height="752">
+    <frame id="44:5265" name="Button" x="362" y="100" width="345" height="456">
+      <symbol id="44:5266" name="Variant=Primary, State=Default, Size=Medium" x="20" y="20" width="75" height="40" />
+      <symbol id="44:5270" name="Variant=Primary, State=Hover, Size=Medium" x="135" y="20" width="75" height="40" />
+      <symbol id="44:5274" name="Variant=Primary, State=Disabled, Size=Medium" x="250" y="20" width="75" height="40" />
+      <symbol id="44:5278" name="Variant=Neutral, State=Default, Size=Medium" x="20" y="100" width="75" height="40" />
+      <symbol id="44:5282" name="Variant=Neutral, State=Hover, Size=Medium" x="135" y="100" width="75" height="40" />
+      <symbol id="44:5286" name="Variant=Neutral, State=Disabled, Size=Medium" x="250" y="100" width="75" height="40" />
+      <symbol id="44:5290" name="Variant=Subtle, State=Default, Size=Medium" x="20" y="180" width="75" height="40" />
+      <symbol id="44:5294" name="Variant=Subtle, State=Hover, Size=Medium" x="135" y="180" width="75" height="40" />
+      <symbol id="44:5298" name="Variant=Subtle, State=Disabled, Size=Medium" x="250" y="180" width="75" height="40" />
+      <symbol id="44:5302" name="Variant=Primary, State=Default, Size=Small" x="24" y="260" width="67" height="32" />
+      <symbol id="44:5306" name="Variant=Primary, State=Hover, Size=Small" x="139" y="260" width="67" height="32" />
+      <symbol id="44:5310" name="Variant=Primary, State=Disabled, Size=Small" x="254" y="260" width="67" height="32" />
+      <symbol id="44:5314" name="Variant=Neutral, State=Default, Size=Small" x="24" y="332" width="67" height="32" />
+      <symbol id="44:5318" name="Variant=Neutral, State=Hover, Size=Small" x="139" y="332" width="67" height="32" />
+      <symbol id="44:5322" name="Variant=Neutral, State=Disabled, Size=Small" x="254" y="332" width="67" height="32" />
+      <symbol id="44:5326" name="Variant=Subtle, State=Default, Size=Small" x="24" y="404" width="67" height="32" />
+      <symbol id="44:5330" name="Variant=Subtle, State=Hover, Size=Small" x="139" y="404" width="67" height="32" />
+      <symbol id="44:5334" name="Variant=Subtle, State=Disabled, Size=Small" x="254" y="404" width="67" height="32" />
+    </frame>
+    <frame id="44:5338" name="Icon Button" x="1896" y="100" width="290" height="456">
+      <symbol id="44:5339" name="Variant=Primary, State=Default, Size=Medium" x="20" y="20" width="44" height="44" />
+      <symbol id="44:5341" name="Variant=Primary, State=Default, Size=Small" x="24" y="260" width="36" height="36" />
+      <symbol id="44:5343" name="Variant=Neutral, State=Default, Size=Medium" x="20" y="100" width="44" height="44" />
+      <symbol id="44:5345" name="Variant=Neutral, State=Default, Size=Small" x="24" y="332" width="36" height="36" />
+      <symbol id="44:5347" name="Variant=Subtle, State=Default, Size=Medium" x="20" y="180" width="40" height="40" />
+      <symbol id="44:5349" name="Variant=Subtle, State=Default, Size=Small" x="24" y="404" width="36" height="36" />
+      <symbol id="44:5351" name="Variant=Primary, State=Hover, Size=Medium" x="125" y="20" width="44" height="44" />
+      <symbol id="44:5353" name="Variant=Primary, State=Hover, Size=Small" x="129" y="260" width="36" height="36" />
+      <symbol id="44:5355" name="Variant=Neutral, State=Hover, Size=Medium" x="125" y="100" width="44" height="44" />
+      <symbol id="44:5357" name="Variant=Neutral, State=Hover, Size=Small" x="129" y="332" width="36" height="36" />
+      <symbol id="44:5359" name="Variant=Subtle, State=Hover, Size=Medium" x="125" y="180" width="40" height="40" />
+      <symbol id="44:5361" name="Variant=Subtle, State=Hover, Size=Small" x="129" y="404" width="36" height="36" />
+      <symbol id="44:5363" name="Variant=Primary, State=Disabled, Size=Medium" x="230" y="20" width="44" height="44" />
+      <symbol id="44:5365" name="Variant=Primary, State=Disabled, Size=Small" x="234" y="260" width="36" height="36" />
+      <symbol id="44:5367" name="Variant=Neutral, State=Disabled, Size=Medium" x="230" y="100" width="44" height="44" />
+      <symbol id="44:5369" name="Variant=Neutral, State=Disabled, Size=Small" x="234" y="332" width="36" height="36" />
+      <symbol id="44:5371" name="Variant=Subtle, State=Disabled, Size=Medium" x="230" y="180" width="40" height="40" />
+      <symbol id="44:5373" name="Variant=Subtle, State=Disabled, Size=Small" x="234" y="404" width="36" height="36" />
+    </frame>
+    <frame id="44:5375" name="Button Group" x="2462" y="100" width="280" height="552">
+      <symbol id="44:5376" name="Align=Start" x="20" y="124" width="240" height="40" />
+      <symbol id="44:5379" name="Align=End" x="20" y="228" width="240" height="40" />
+      <symbol id="44:5382" name="Align=Center" x="20" y="332" width="240" height="40" />
+      <symbol id="44:5385" name="Align=Justify" x="20" y="20" width="240" height="40" />
+      <symbol id="44:5388" name="Align=Stack" x="20" y="436" width="240" height="96" />
+    </frame>
+    <instance id="44:5391" name="_Component Annotation" x="374" y="556" width="84" height="54" />
+    <instance id="44:5392" name="_Component Annotation" x="1890" y="556" width="84" height="54" />
+    <instance id="44:5393" name="_Component Annotation" x="1141" y="404" width="84" height="54" />
+    <instance id="44:5394" name="_Component Annotation" x="498" y="556" width="65" height="54" />
+    <instance id="44:5395" name="_Component Annotation" x="2005" y="556" width="65" height="54" />
+    <instance id="44:5396" name="_Component Annotation" x="1265" y="404" width="65" height="54" />
+    <instance id="44:5397" name="_Component Annotation" x="599" y="556" width="93" height="54" />
+    <instance id="44:5398" name="_Component Annotation" x="2096" y="556" width="93" height="54" />
+    <instance id="44:5399" name="_Component Annotation" x="1366" y="404" width="93" height="54" />
+    <instance id="44:5400" name="_Component Annotation" x="246" y="121" width="108" height="30" />
+    <instance id="44:5401" name="_Component Annotation" x="1780" y="121" width="108" height="30" />
+    <instance id="44:5402" name="_Component Annotation" x="1013" y="121" width="108" height="30" />
+    <instance id="44:5403" name="_Component Annotation" x="246" y="357" width="108" height="30" />
+    <instance id="44:5404" name="_Component Annotation" x="1780" y="357" width="108" height="30" />
+    <instance id="44:5405" name="_Component Annotation" x="1013" y="277" width="108" height="30" />
+    <instance id="44:5406" name="_Component Annotation" x="246" y="201" width="108" height="30" />
+    <instance id="44:5407" name="_Component Annotation" x="1780" y="201" width="108" height="30" />
+    <instance id="44:5408" name="_Component Annotation" x="246" y="429" width="108" height="30" />
+    <instance id="44:5409" name="_Component Annotation" x="1780" y="429" width="108" height="30" />
+    <instance id="44:5410" name="_Component Annotation" x="256" y="281" width="98" height="30" />
+    <instance id="44:5411" name="_Component Annotation" x="1790" y="281" width="98" height="30" />
+    <instance id="44:5412" name="_Component Annotation" x="1023" y="201" width="98" height="30" />
+    <instance id="44:5413" name="_Component Annotation" x="256" y="501" width="98" height="30" />
+    <instance id="44:5414" name="_Component Annotation" x="1790" y="501" width="98" height="30" />
+    <instance id="44:5415" name="_Component Annotation" x="1023" y="349" width="98" height="30" />
+    <instance id="44:5416" name="_Component Annotation" x="2346" y="121" width="108" height="30" />
+    <instance id="44:5417" name="_Component Annotation" x="2365" y="225" width="89" height="30" />
+    <instance id="44:5418" name="_Component Annotation" x="2385" y="329" width="69" height="30" />
+    <instance id="44:5419" name="_Component Annotation" x="2356" y="433" width="98" height="30" />
+    <instance id="44:5420" name="_Component Annotation" x="2365" y="565" width="89" height="30" />
+    <frame id="44:5421" name="Button Danger" x="1129" y="100" width="345" height="304">
+      <symbol id="44:5422" name="Variant=Primary, State=Default, Size=Medium" x="20" y="20" width="75" height="40" />
+      <symbol id="44:5426" name="Variant=Primary, State=Hover, Size=Medium" x="135" y="20" width="75" height="40" />
+      <symbol id="44:5430" name="Variant=Subtle, State=Default, Size=Medium" x="20" y="100" width="75" height="40" />
+      <symbol id="44:5434" name="Variant=Subtle, State=Hover, Size=Medium" x="135" y="100" width="75" height="40" />
+      <symbol id="44:5438" name="Variant=Primary, State=Default, Size=Small" x="24" y="180" width="67" height="32" />
+      <symbol id="44:5442" name="Variant=Primary, State=Hover, Size=Small" x="139" y="180" width="67" height="32" />
+      <symbol id="44:5446" name="Variant=Subtle, State=Default, Size=Small" x="24" y="252" width="67" height="32" />
+      <symbol id="44:5450" name="Variant=Subtle, State=Hover, Size=Small" x="139" y="252" width="67" height="32" />
+      <symbol id="44:5454" name="Variant=Primary, State=Disabled, Size=Medium" x="250" y="20" width="75" height="40" />
+      <symbol id="44:5458" name="Variant=Subtle, State=Disabled, Size=Medium" x="250" y="100" width="75" height="40" />
+      <symbol id="44:5462" name="Variant=Primary, State=Disabled, Size=Small" x="254" y="180" width="67" height="32" />
+      <symbol id="44:5466" name="Variant=Subtle, State=Disabled, Size=Small" x="254" y="252" width="67" height="32" />
+    </frame>
+    <instance id="44:5470" name="_Component Annotation" x="867" y="121" width="106" height="118" />
+    <instance id="44:5471" name="_Component Annotation" x="100" y="121" width="106" height="198" />
+    <instance id="44:5472" name="_Component Annotation" x="1634" y="121" width="106" height="198" />
+    <instance id="44:5473" name="_Component Annotation" x="876" y="277" width="97" height="110" />
+    <instance id="44:5474" name="_Component Annotation" x="109" y="357" width="97" height="182" />
+    <instance id="44:5475" name="_Component Annotation" x="1643" y="357" width="97" height="182" />
+    <frame id="44:5476" name="Panel Image Double" x="1839" y="845" width="1635" height="440">
+      <symbol id="44:5477" name="Platform=Desktop" x="20" y="20" width="1200" height="400" />
+      <symbol id="44:5480" name="Platform=Mobile" x="1240" y="20" width="375" height="400" />
+    </frame>
+  </section>
+  <instance id="44:5483" name="Button" x="1519" y="0" width="99" height="40" />
+  <frame id="44:5484" name="Card Grid Icon" x="2003" y="929" width="1635" height="1067">
+    <symbol id="44:5485" name="Platform=Desktop" x="20" y="20" width="1200" height="551" />
+    <symbol id="44:5494" name="Platform=Mobile" x="1240" y="20" width="375" height="1027" />
+  </frame>
+  <frame id="2031:1565" name="card" x="3736" y="1463" width="555" height="145">
+    <symbol id="2031:1564" name="Size=Large" x="20" y="20" width="326" height="105" />
+    <symbol id="2031:1563" name="Size=small" x="378" y="20" width="157" height="82" />
+  </frame>
+</section>
+IMPORTANT: The user has selected a section node, so you have received a sparse metadata response. You MUST call get_design_context on the nodes or their sublayers individually based on their IDs to implement the design.

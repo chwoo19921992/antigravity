@@ -1,0 +1,187 @@
+<section id="2031:788" name="디자인" x="10057" y="17646" width="3577" height="4552">
+  <frame id="2030:789" name="Clean &amp; Professional Landing Page" x="100" y="100" width="1920" height="4010">
+    <instance id="2042:935" name="Header" x="0" y="0" width="1200" height="104" />
+    <frame id="2030:804" name="Hero" x="0" y="104" width="1920" height="1144">
+      <frame id="2030:805" name="Hero Content" x="560" y="120" width="800" height="376">
+        <frame id="2030:806" name="Badge" x="310" y="0" width="180" height="28">
+          <text id="2030:807" name="50+ Companies Trust Us" x="12" y="6" width="156" height="16" />
+        </frame>
+        <text id="2030:808" name="실무에서 바로 쓰는 AI &amp; Figma 실전 교육" x="81.5" y="52" width="637" height="172" />
+        <text id="2030:809" name="10년차 프로덕트 디자이너가 직접 가르치는  실습 중심 Figma &amp; AI 교육." x="0" y="248" width="800" height="64" />
+        <frame id="2030:810" name="Hero Buttons" x="272.5" y="336" width="255" height="40">
+          <instance id="2042:985" name="Primary" x="0" y="0" width="117" height="40" />
+          <instance id="2042:992" name="Secondary" x="133" y="0" width="122" height="40" />
+        </frame>
+      </frame>
+      <frame id="2030:817" name="Hero Image" x="120" y="544" width="1680" height="480" />
+    </frame>
+    <frame id="2030:818" name="About Section" x="0" y="1248" width="1920" height="715">
+      <frame id="2030:819" name="Section Header" x="120" y="120" width="1680" height="126">
+        <text id="2030:820" name="About Me" x="797.5" y="0" width="85" height="17" />
+        <text id="2030:821" name="성함을 적어주세요" x="661.5" y="33" width="357" height="58" />
+        <text id="2030:822" name="10년 이상의 실무 경험에서 쌓아온 전문 역량입니다." x="540" y="107" width="600" height="19" />
+      </frame>
+      <frame id="2030:823" name="About Grid" x="120" y="270" width="1680" height="325">
+        <frame id="2030:824" name="Avatar" x="0" y="42.5" width="240" height="240" />
+        <frame id="2030:825" name="Bio" x="304" y="68" width="1376" height="189">
+          <text id="2030:826" name="2014년부터 디자인 실무를 시작하여, 현재는 high stand 대표이자 Figma 전문 에듀케이터로 활동하고 있습니다. 복잡한 도구를 쉽게, 이론보다는 실습으로, 현장에서 바로 쓸 수 있는 교육을 지향합니다. Figma 전문 서적 3권을 출간했으며, 2023년부터 Figmapedia를 운영하고, 4,000명 규모의 국내 최대 Figma &amp; 디자인 커뮤니티를 이끌고 있습니다." x="0" y="0" width="1376" height="60" />
+          <frame id="2031:1406" name="about-row-2" x="0" y="84" width="1376" height="105">
+            <instance id="2031:1573" name="card" x="0" y="0" width="332" height="105" />
+            <instance id="2031:1585" name="card" x="348" y="0" width="332" height="105" />
+            <instance id="2031:1581" name="card" x="696" y="0" width="332" height="105" />
+            <instance id="2031:1577" name="card" x="1044" y="0" width="332" height="105" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="2030:840" name="Services Section" x="0" y="1963" width="1920" height="803">
+      <frame id="2030:841" name="Section Header" x="120" y="120" width="1680" height="151">
+        <text id="2030:842" name="Services" x="800" y="0" width="80" height="17" />
+        <text id="2030:843" name="실습 중심의 교육" x="678" y="33" width="324" height="58" />
+        <text id="2030:844" name="듣기만 하는 강의는 그만. 실제 프로젝트 기반의 핸즈온 교육으로  현장에서 바로 적용할 수 있는 스킬을 익힙니다." x="540" y="107" width="600" height="44" />
+      </frame>
+      <instance id="2042:1003" name="Cards Grid" x="360" y="295" width="1200" height="388" />
+    </frame>
+    <frame id="2030:864" name="Contact Section" x="0" y="2766" width="1920" height="776">
+      <frame id="2030:865" name="Section Header" x="120" y="120" width="1680" height="126">
+        <text id="2030:866" name="Contact" x="800.5" y="0" width="79" height="17" />
+        <text id="2030:867" name="교육 문의 &amp; 협업" x="679" y="33" width="322" height="58" />
+        <text id="2030:868" name="기업 출강, 온라인 강의 협업, 또는 디자인 관련 문의가 있으시면 이메일로 편하게 연락주세요." x="0" y="107" width="1680" height="19" />
+      </frame>
+      <frame id="2030:869" name="Contact Form" x="560" y="270" width="800" height="386">
+        <frame id="2030:870" name="Form Left" x="40" y="40" width="720" height="156">
+          <instance id="2042:1248" name="Name Field" x="0" y="0" width="720" height="70" />
+          <instance id="2042:1259" name="Email Field" x="0" y="86" width="720" height="70" />
+        </frame>
+        <frame id="2030:879" name="Form Right" x="40" y="220" width="720" height="126">
+          <instance id="2042:1270" name="Message Field" x="0" y="0" width="720" height="70" />
+          <instance id="2042:1281" name="Submit" x="0" y="86" width="720" height="40" />
+        </frame>
+      </frame>
+    </frame>
+    <instance id="2042:1288" name="Footer" x="0" y="3542" width="1200" height="468" />
+  </frame>
+  <frame id="2034:788" name="Tablet - 768px" x="2177" y="100" width="768" height="3704">
+    <instance id="2031:1534" name="Header" x="0" y="0" width="768" height="84" />
+    <frame id="2034:809" name="Hero" x="0" y="84" width="768" height="784">
+      <frame id="2034:810" name="Hero Content" x="34" y="56" width="700" height="280">
+        <frame id="2034:811" name="Badge" x="260" y="0" width="180" height="28">
+          <text id="2034:812" name="50+ Companies Trust Us" x="12" y="6" width="156" height="16" />
+        </frame>
+        <text id="2034:813" name="실무에서 바로 쓰는 AI &amp; Figma 실전 교육" x="0" y="48" width="700" height="92" />
+        <text id="2034:814" name="10년차 프로덕트 디자이너가 직접 가르치는 실습 중심 Figma &amp; AI 교육." x="0" y="160" width="700" height="60" />
+        <frame id="2034:815" name="Hero Buttons" x="222.5" y="240" width="255" height="40">
+          <instance id="2043:1146" name="Primary" x="0" y="0" width="117" height="40" />
+          <instance id="2043:1153" name="Secondary" x="133" y="0" width="122" height="40" />
+        </frame>
+      </frame>
+      <frame id="2034:825" name="Hero Image" x="32" y="368" width="704" height="360" />
+    </frame>
+    <frame id="2034:826" name="About Section" x="0" y="868" width="768" height="560">
+      <frame id="2034:827" name="Section Header" x="34" y="56" width="700" height="99">
+        <text id="2034:828" name="About Me" x="307.5" y="0" width="85" height="17" />
+        <text id="2034:829" name="성함을 적어주세요" x="228.5" y="29" width="243" height="39" />
+        <text id="2034:830" name="10년 이상의 실무 경험에서 쌓아온 전문 역량입니다." x="0" y="80" width="700" height="19" />
+      </frame>
+      <frame id="2034:831" name="About Grid" x="34" y="195" width="700" height="309">
+        <frame id="2035:793" name="about-row-1" x="0" y="0" width="700" height="180">
+          <frame id="2034:832" name="Avatar" x="0" y="0" width="180" height="180" />
+          <frame id="2034:833" name="Bio" x="204" y="0" width="496" height="140">
+            <text id="2034:834" name="2014년부터 디자인 실무를 시작하여, 현재는 high stand 대표이자 Figma 전문 에듀케이터로 활동하고 있습니다. 복잡한 도구를 쉽게, 이론보다는 실습으로, 현장에서 바로 쓸 수 있는 교육을 지향합니다. Figma 전문 서적 3권을 출간했으며, 2023년부터 Figmapedia를 운영하고, 4,000명 규모의 국내 최대 Figma &amp; 디자인 커뮤니티를 이끌고 있습니다." x="0" y="0" width="496" height="140" />
+          </frame>
+        </frame>
+        <frame id="2031:1612" name="about-row-2" x="0" y="204" width="700" height="105">
+          <instance id="2031:1613" name="card" x="0" y="0" width="163" height="105" />
+          <instance id="2031:1614" name="card" x="179" y="0" width="163" height="105" />
+          <instance id="2031:1615" name="card" x="358" y="0" width="163" height="105" />
+          <instance id="2031:1616" name="card" x="537" y="0" width="163" height="105" />
+        </frame>
+      </frame>
+    </frame>
+    <frame id="2034:848" name="Services Section" x="0" y="1428" width="768" height="732">
+      <frame id="2034:849" name="Section Header" x="34" y="56" width="700" height="118">
+        <text id="2034:850" name="Services" x="310" y="0" width="80" height="17" />
+        <text id="2034:851" name="실습 중심의 교육" x="239.5" y="29" width="221" height="39" />
+        <text id="2034:852" name="듣기만 하는 강의는 그만. 실제 프로젝트 기반의 핸즈온 교육으로  현장에서 바로 적용할 수 있는 스킬을 익힙니다." x="0" y="80" width="700" height="38" />
+      </frame>
+      <instance id="2031:1807" name="Cards Grid" x="196.5" y="214" width="375" height="462" />
+    </frame>
+    <frame id="2034:894" name="Contact Section" x="0" y="2160" width="768" height="625">
+      <frame id="2034:895" name="Section Header" x="34" y="56" width="700" height="99">
+        <text id="2034:896" name="Contact" x="310.5" y="0" width="79" height="17" />
+        <text id="2034:897" name="교육 문의 &amp; 협업" x="239.5" y="29" width="221" height="39" />
+        <text id="2034:898" name="기업 출강, 온라인 강의 협업, 또는 디자인 관련 문의가 있으시면 이메일로 편하게 연락주세요." x="0" y="80" width="700" height="19" />
+      </frame>
+      <frame id="2034:899" name="Contact Form" x="34" y="195" width="700" height="374">
+        <instance id="2043:1410" name="Name Input" x="32" y="32" width="636" height="70" />
+        <instance id="2043:1421" name="Email Input" x="32" y="122" width="636" height="70" />
+        <instance id="2043:1432" name="Message Input" x="32" y="212" width="636" height="70" />
+        <instance id="2043:1443" name="Submit" x="32" y="302" width="636" height="40" />
+      </frame>
+    </frame>
+    <instance id="2043:1450" name="Footer" x="0" y="2785" width="375" height="919" />
+  </frame>
+  <frame id="2034:946" name="Mobile - 375px" x="3102" y="100" width="375" height="3827">
+    <instance id="2031:1523" name="Header" x="0" y="0" width="375" height="84" />
+    <frame id="2034:967" name="Hero" x="0" y="84" width="375" height="587">
+      <frame id="2034:968" name="Hero Content" x="20" y="32" width="335" height="283">
+        <frame id="2034:969" name="Badge" x="83.5" y="0" width="168" height="27">
+          <text id="2034:970" name="50+ Companies Trust Us" x="12" y="6" width="144" height="15" />
+        </frame>
+        <text id="2034:971" name="실무에서 바로 쓰는 AI &amp; Figma 실전 교육" x="0" y="43" width="335" height="72" />
+        <text id="2034:972" name="10년차 프로덕트 디자이너가 직접 가르치는 실습 중심 Figma &amp; AI 교육." x="0" y="131" width="335" height="44" />
+        <frame id="2034:973" name="Hero Buttons" x="0" y="191" width="335" height="92">
+          <instance id="2044:1435" name="Primary" x="0" y="0" width="335" height="40" />
+          <instance id="2044:1442" name="Secondary" x="0" y="52" width="335" height="40" />
+        </frame>
+      </frame>
+      <frame id="2034:983" name="Hero Image" x="20" y="335" width="335" height="220" />
+    </frame>
+    <frame id="2034:984" name="About Section" x="0" y="671" width="375" height="845">
+      <frame id="2034:985" name="Section Header" x="20" y="32" width="335" height="83">
+        <text id="2034:986" name="About Me" x="130.5" y="0" width="74" height="15" />
+        <text id="2034:987" name="성함을 적어주세요" x="84" y="27" width="167" height="27" />
+        <text id="2034:988" name="10년 이상의 실무 경험에서 쌓아온 전문 역량입니다." x="0" y="66" width="335" height="17" />
+      </frame>
+      <frame id="2034:989" name="About Grid" x="20" y="135" width="335" height="678">
+        <frame id="2034:990" name="Avatar" x="107.5" y="0" width="120" height="120" />
+        <frame id="2034:991" name="Bio" x="0" y="136" width="335" height="542">
+          <text id="2034:992" name="2014년부터 디자인 실무를 시작하여, 현재는 high stand 대표이자 Figma 전문 에듀케이터로 활동하고 있습니다. 복잡한 도구를 쉽게, 이론보다는 실습으로, 현장에서 바로 쓸 수 있는 교육을 지향합니다. Figma 전문 서적 3권을 출간했으며, 2023년부터 Figmapedia를 운영하고, 4,000명 규모의 국내 최대 Figma &amp; 디자인 커뮤니티를 이끌고 있습니다." x="0" y="0" width="335" height="154" />
+          <frame id="2031:1420" name="about-row-2" x="0" y="166" width="335" height="376">
+            <instance id="2031:1588" name="card" x="0" y="0" width="335" height="82" />
+            <instance id="2031:1594" name="card" x="0" y="98" width="335" height="82" />
+            <instance id="2031:1598" name="card" x="0" y="196" width="335" height="82" />
+            <instance id="2031:1602" name="card" x="0" y="294" width="335" height="82" />
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="2034:1006" name="Services Section" x="0" y="1516" width="375" height="678">
+      <frame id="2034:1007" name="Section Header" x="20" y="32" width="335" height="132">
+        <text id="2034:1008" name="Services" x="132.5" y="0" width="70" height="15" />
+        <text id="2034:1009" name="실습 중심의 교육" x="91.5" y="27" width="152" height="27" />
+        <text id="2034:1010" name="듣기만 하는 강의는 그만. 실제 프로젝트 기반의 핸즈온 교육으로 현장에서 바로 적용할 수 있는 스킬을 익힙니다." x="0" y="66" width="335" height="66" />
+      </frame>
+      <instance id="2044:1454" name="Cards Grid" x="0" y="184" width="375" height="462" />
+    </frame>
+    <frame id="2034:1052" name="Contact Section" x="0" y="2194" width="375" height="594">
+      <frame id="2034:1053" name="Section Header" x="20" y="32" width="335" height="100">
+        <text id="2034:1054" name="Contact" x="133" y="0" width="69" height="15" />
+        <text id="2034:1055" name="교육 문의 &amp; 협업" x="91.5" y="27" width="152" height="27" />
+        <text id="2034:1056" name="기업 출강, 온라인 강의 협업, 또는 디자인 관련 문의가 있으시면 이메일로 편하게 연락주세요." x="0" y="66" width="335" height="34" />
+      </frame>
+      <frame id="2034:1057" name="Contact Form" x="20" y="152" width="335" height="410">
+        <frame id="2034:1058" name="Form Left" x="20" y="20" width="295" height="200">
+          <instance id="2044:1823" name="Name" x="0" y="0" width="120" height="86" />
+          <instance id="2044:1834" name="Email" x="0" y="98" width="120" height="102" />
+        </frame>
+        <frame id="2034:1067" name="Form Right" x="20" y="236" width="295" height="154">
+          <instance id="2044:1845" name="Message" x="0" y="0" width="120" height="102" />
+          <instance id="2044:1856" name="Submit" x="0" y="114" width="295" height="40" />
+        </frame>
+      </frame>
+    </frame>
+    <instance id="2044:1863" name="Footer" x="0" y="2788" width="375" height="1039" />
+  </frame>
+</section>
+IMPORTANT: The user has selected a section node, so you have received a sparse metadata response. You MUST call get_design_context on the nodes or their sublayers individually based on their IDs to implement the design.

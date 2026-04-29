@@ -1,0 +1,115 @@
+# Figma Variables → Design Tokens 시스템 구축 계획
+
+요청하신 피그마 노드의 Variables 데이터를 분석하여 `primitives`(원시 색상)와 `semantic`(용도 기반 색상)의 2-Tier 구조로 분리하고, 이를 프로젝트 디자인 시스템으로 통합하는 계획입니다.
+
+## User Review Required
+
+> [!IMPORTANT]
+> 이전 단계에서 `create-next-app`으로 프로젝트를 생성할 때 `src/` 디렉토리가 아닌 루트(root)에 `app/` 디렉토리가 생성된 상태입니다.
+> 
+> 요청하신 `src/styles/tokens.ts`와 `src/global.css` 위치를 맞추기 위해 다음 중 선호하시는 방식을 알려주세요.
+> 1. 기존의 `app/` 폴더를 `src/app/`으로 이동시키고, 전체 프로젝트 구조를 `src` 기반으로 변경 (권장)
+> 2. `app/` 폴더는 루트에 두고 `src/styles/tokens.ts`와 `src/global.css`만 별도로 생성 후 연동
+
+## Proposed Changes
+
+### 1. `src/styles/tokens.ts` 생성
+추출된 피그마 변수(JSON) 중 색상값(Hex)들을 중복 제거하여 `primitives`로 정의하고, 이를 참조하는 `semantic` 객체를 구성합니다.
+
+#### [NEW] `src/styles/tokens.ts`
+```typescript
+// 1. Primitives (원시 색상)
+export const primitives = {
+  white: '#ffffff',
+  black: {
+    100: '#0c0c0d0d',
+    200: '#0c0c0d1a',
+  },
+  gray: {
+    50: '#f5f5f5',
+    100: '#e6e6e6',
+    200: '#d9d9d9',
+    300: '#b3b3b3',
+    400: '#767676',
+    500: '#5a5a5a',
+    600: '#434343',
+    700: '#2c2c2c',
+    800: '#1e1e1e',
+  },
+  // 브랜드, 긍정, 경고, 위험 색상 등...
+};
+
+// 2. Semantic (용도 기반)
+export const semantic = {
+  background: {
+    default: primitives.white,
+    secondary: primitives.gray[50],
+    brand: primitives.gray[700], // #2c2c2c
+    // ...
+  },
+  text: {
+    default: primitives.gray[800], // #1e1e1e
+    // ...
+  },
+  border: {
+    default: primitives.gray[200], // #d9d9d9
+    // ...
+  }
+};
+```
+
+### 2. `src/global.css` (또는 `src/app/globals.css`) 수정
+CSS 변수(`--*`)를 정의하여 Tailwind가 토큰 값을 참조할 수 있도록 합니다.
+#### [MODIFY] `src/global.css`
+```css
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Backgrounds */
+    --bg-default: #ffffff;
+    --bg-secondary: #f5f5f5;
+    /* ... semantic tokens ... */
+  }
+}
+```
+
+### 3. `tailwind.config.ts` 연동
+Tailwind에서 시맨틱 토큰을 사용할 수 있도록 `theme.extend`에 CSS 변수를 매핑합니다.
+#### [MODIFY] `tailwind.config.ts`
+```typescript
+import type { Config } from "tailwindcss";
+
+const config: Config = {
+  content: [
+    "./src/**/*.{js,ts,jsx,tsx,mdx}",
+    "./app/**/*.{js,ts,jsx,tsx,mdx}",
+  ],
+  theme: {
+    extend: {
+      colors: {
+        background: {
+          default: "var(--bg-default)",
+          secondary: "var(--bg-secondary)",
+          // ...
+        },
+        text: {
+          // ...
+        }
+      },
+      // 스페이싱(Space), 폰트 크기(Title/Body) 등도 함께 반영
+    },
+  },
+  plugins: [],
+};
+export default config;
+```
+
+## Verification Plan
+1. `npm run dev`를 실행하여 컴파일 에러 여부 확인
+2. 임의의 페이지에 `bg-background-default text-text-default` 등 생성된 유틸리티 클래스가 정상적으로 작동하는지 확인
+3. 프로젝트 내 하드코딩된 HEX 값이 생성되지 않았는지 확인 (린트/수동 검수)
+
+이대로 진행해도 될까요? 구조 이동(1번안/2번안)에 대한 피드백도 함께 부탁드립니다.

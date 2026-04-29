@@ -1,0 +1,13 @@
+{
+  "https://mcp.supabase.com/mcp": {
+    "client_id": "eb5321d0-d093-4a49-8ad3-5fb7f24ea26f",
+    "client_secret": "sba_4c7577712ae6f5c9f8e18aacc1f1dd5b6b1dc3a8",
+    "token": {
+      "access_token": "sbp_oauth_2745d51fbc0d5cfcbcf39ff13d521bb33a783d38",
+      "token_type": "Bearer",
+      "refresh_token": "BGTTCrcnNhuGLEOFwr",
+      "expiry": "2026-04-30T13:15:04.536094+09:00"
+    },
+    "token_url": "https://api.supabase.com/v1/oauth/token"
+  }
+}

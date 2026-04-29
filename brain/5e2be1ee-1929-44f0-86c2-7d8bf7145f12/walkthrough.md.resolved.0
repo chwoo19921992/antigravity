@@ -1,0 +1,10 @@
+# 디자인 토큰 시스템 적용 및 src/ 폴더 전환
+
+## 주요 변경 사항
+- 기존 루트의 `app/` 디렉토리를 Next.js 권장 구조에 맞게 `src/app/`으로 이동했습니다.
+- `tsconfig.json`의 경로 에일리어스(`@/*`)를 `./src/*`로 올바르게 업데이트했습니다.
+- `src/styles/tokens.ts` 파일을 생성하여 Figma Variables에서 추출한 색상 토큰을 `primitives`와 `semantic`의 2-Tier 구조로 매핑했습니다.
+- Next.js 15+ / Tailwind CSS v4 환경에 맞게 `src/app/globals.css` 내부에 `@theme` 지시어와 함께 변수를 선언하여 Tailwind 클래스로 바로 사용할 수 있도록 통합했습니다.
+
+## 검증 완료
+- `npm run build` 결과 에러 없이 성공적으로 빌드됨을 확인했습니다.

@@ -1,0 +1,4 @@
+- [ ] Move `app/` directory to `src/app/`
+- [ ] Create `src/styles/tokens.ts` (primitives/semantic 2-tier)
+- [ ] Update `src/app/globals.css` with Tailwind v4 CSS variables
+- [ ] Update `tsconfig.json` if needed
